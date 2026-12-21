@@ -16,6 +16,15 @@ public class Question {
          * 나누기한 나머지 : 20
          * */
 
+        int num1 = 20;
+        int num2 = 30;
+
+        System.out.println("더하기 결과 : " + (num1 + num2));
+        System.out.println("빼기 결과 : " + (num1 - num2));
+        System.out.println("곱하기 결과 : " + (num1 * num2));
+        System.out.println("나누기한 몫 : " + (num1 / num2));
+        System.out.println("나누기한 나머지 : " + (num1 % num2));
+
         /* Application02
          * 사각형의 넓이와 둘레를 구하는 문제이다.
          * 너비 12.5 높이 36.4를 변수에 저장하고
