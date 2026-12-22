@@ -34,8 +34,8 @@ public class Question {
         double english =70.8;
         System.out.println("english : " + english);
 
-        System.out.println("총점 :" + (korean + math + english));
-        System.out.println("평균 :" + ((korean + math + english)/3));
+        System.out.println("총점 :" + (int)(korean + math + english));
+        System.out.println("평균 :" + (int)((korean + math + english)/3));
     }
 
 }
