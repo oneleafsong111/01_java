@@ -11,6 +11,11 @@ public class Question {
          * -- 출력 예시 --
          * 문자 a의 unicode : 97
          * */
+        char ch = 'a';
+        int unicode = 'a' ;
+        System.out.println("unicode : " + unicode);
+
+
 
 
         /* Application02
@@ -21,6 +26,16 @@ public class Question {
          * 총점 : 201
          * 평균 : 67
          *  */
+
+        double korean = 80.5;
+        System.out.println("korean : " + korean);
+        double math = 50.6;
+        System.out.println("math : " + math);
+        double english =70.8;
+        System.out.println("english : " + english);
+
+        System.out.println("총점 :" + (korean + math + english));
+        System.out.println("평균 :" + ((korean + math + english)/3));
     }
 
 }
