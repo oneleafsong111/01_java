@@ -11,10 +11,12 @@ public class Application2 {
     }
 
     public void methodA(){
+
         System.out.println("methodA() 호출");
         methodB();
         System.out.println("methodA() 종료");
     }
+
 
     public void methodB(){
         System.out.println("methodB() 호출");

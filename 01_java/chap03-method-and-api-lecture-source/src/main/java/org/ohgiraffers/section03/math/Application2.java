@@ -4,26 +4,26 @@ import java.util.Random;
 
 public class Application2 {
     public static void main(String[] args) {
-
         /* 사용자 범위의 난수 발생 시키기 */
 
         /* 1. Math.random() */
-        /* 0~ 12 사이의 난수 발생 (정수) */
+        /* 0 ~ 12 사이의 난수 발생 (정수) */
         int random1 = (int)(Math.random() * 13);
-                    // 0.0 <= x  < 12.0
-                    // 0.0 <= x * 13 < 12.0
-                    // 0.0 <= (int)(x * 13) < 12
+                    // 0.0 <= x < 1.0
+                    // 0.0 <= x * 13 < 13.0
+                    // 0 <= (int)(x * 13) < 13
         System.out.println("random1 = " + random1);
 
-        /* 1~10 사이 난수 발생 (정수) */
-        int random2 = (int)(Math.random() * 10 + 1 );
-                    // 0.0 <= x  < 1.0
-                    // 0.0 <= x * 10 + 1 < 11.0
-                    // 1.0 <= (int)(x * 10 + 1) < 11
+        /* 1 ~ 10 사이 난수 발생 (정수) */
+        int random2 = (int)(Math.random() * 10 + 1);
+                    // 0.0 <= x < 1.0
+                    // 0.0 <= x * 10 < 10.0
+                    // 1.0 <= x * 10 + 1 < 11.0
+                    // 1 <= (int)(x * 10 + 1) < 11
         System.out.println("random2 = " + random2);
 
         /* 1 ~ 45 사이 난수 발생 (정수) */
-        int random3 = (int)(Math.random() * 45 +1 );
+        int random3 = (int)(Math.random() * 45 + 1);
         System.out.println("random3 = " + random3);
 
         /* 2. Random 클래스 */
@@ -33,7 +33,7 @@ public class Application2 {
         System.out.println("random4 = " + random4);
 
         /* 1 ~ 45 사이 난수 발생 (정수) */
-        int random5 = random.nextInt(45) +1;
+        int random5 = random.nextInt(45) + 1;
         System.out.println("random5 = " + random5);
 
 

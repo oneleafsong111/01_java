@@ -2,7 +2,7 @@ package org.ohgiraffers.section01.method;
 
 public class Application1 {
 
-    // method == 기능 , 동작
+    // method == 기능, 동작
 
     // main() method : java 프로그램 실행 시 제일 먼저 찾아서 호출하는 메서드
     // -> 호출 되면 {} 지정된 동작(코드) 수행
@@ -18,15 +18,13 @@ public class Application1 {
 
         application1.methodA(); // 메서드 재사용
 
-
         System.out.println("main() 메서드 종료");
-
 
     } // main() end
 
     /* 별도 메서드 선언, 정의
-    *  - 메서드 선언 : 접근제어자 반환형 메서드명(매개변수){}
-    *  - 메서드 정의 : {} 내에 원하는 동작을 코드로 작성
+    * - 메서드 선언 : 접근제어자 반환형 메서드명(매개변수){}
+    * - 메서드 정의 : {} 내에 원하는 동작을 코드로 작성
     * */
     public void methodA(){
         System.out.println("methodA() 호출");
@@ -42,4 +40,5 @@ public class Application1 {
         System.out.println("methodC() 호출");
         System.out.println("methodC() 종료");
     }
+
 }
